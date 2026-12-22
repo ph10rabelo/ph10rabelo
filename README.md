@@ -6,7 +6,7 @@ Foco em **Dados, Inteligência Artificial & Desenvolvimento**
 ---
 
 ### Stack & Ferramentas
-* **Linguagens:** Python, Java, C, SQL, JavaScript, Haskell, Prolog
+* **Linguagens:** Python, Java, C++, SQL, JavaScript, Haskell, Prolog
 * **Dados & IA:** pandas, numpy, matplotlib, scikit-learn, D3.js, modelagem relacional (3FN / PostgreSQL)
 * **Automação & Controle de Versão:** n8n, Git/GitHub
 * **Idiomas:** Inglês avançado | Espanhol intermediário
