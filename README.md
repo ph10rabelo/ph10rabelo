@@ -1,34 +1,24 @@
-# Olá, eu sou o Pedro Henrique! 👋
+# Pedro Henrique
 
-🎓 **Ciência da Computação @ UERJ** (7º Período)
-🎯 **Foco Atual:** Engenharia de Software e preparação para o concurso do **TJRJ**.
-
-### 🛠️ Perfil Técnico & Acadêmico
-Minha formação no Instituto de Matemática e Estatística da UERJ me proporcionou uma base analítica e lógica robusta. Atualmente, busco aplicar essa teoria no desenvolvimento de sistemas eficientes e bem estruturados.
-
-- **Linguagens e Paradigmas:**
-  - **Orientação a Objetos:** Java (Foco em Design Patterns e boas práticas).
-  - **Funcional:** Familiaridade com Haskell por meio de projetos acadêmicos.
-  - **Lógico:** Noções de Prolog aplicadas em resoluções de problemas lógicos.
-
-- **Principais Matérias Concluídas (IME-UERJ):**
-  - Ciclo completo de Cálculo (I, II, III e IV) e Álgebra Linear.
-  - Algoritmos e Estruturas de Dados (I e II).
-  - Algoritmos em Grafos e Teoria da Computação.
-  - Arquitetura de Computadores I.
-
-### 📚 No meu "Radar" (Estudos Atuais)
-Estou antecipando estudos de **Engenharia de Software** e **Padrões de Projeto (GoF)**, preparando o terreno para as disciplinas de Análise de Sistemas e Sistemas Operacionais que cursarei em breve.
-
-### 🔬 O que você encontrará nos meus repositórios?
-- **estudos-design-patterns-java:** Implementações práticas de padrões como *Strategy* e *Adapter*, focando em código desacoplado.
-- **uerj-projetos:** Registros de implementações acadêmicas em Grafos, Java e outros desafios da graduação.
-
-### 🚀 Objetivos
-- 💼 Planejando ingresso no mercado de trabalho (Estágio) por volta de **Julho** de **2026**.
+Estudante de Ciência da Computação @ UERJ (7º período | previsão de conclusão: julho/2028)  
+Foco em **Dados, Inteligência Artificial & Desenvolvimento**
 
 ---
-📫 **Como me encontrar:**
-- [E-mail] ph10rabelo@gmail.com
 
-*“Onde a matemática encontra a computação para criar soluções robustas.”*
+### Stack & Ferramentas
+* **Linguagens:** Python, Java, C, SQL, JavaScript, Haskell, Prolog
+* **Dados & IA:** pandas, numpy, matplotlib, scikit-learn, D3.js, modelagem relacional (3FN / PostgreSQL)
+* **Automação & Controle de Versão:** n8n, Git/GitHub
+* **Idiomas:** Inglês avançado | Espanhol intermediário
+
+### O que você vai encontrar aqui
+* **`chess-java`:** Implementação de um jogo de xadrez em Java com foco em orientação a objetos e modularização.
+* **Dashboard de Xadrez (D3.js / Observable):** Visualização interativa analisando densidade de capturas e distribuição de aberturas em 1.000 partidas.
+* **Banco de Dados Relacional (3FN):** Modelagem normalizada de esquema relacional em SQL.
+* **Projetos acadêmicos:** Estudos de Design Patterns em Java, Grafos e exercícios da graduação.
+
+*(Além dos repositórios públicos, também atuo em um projeto de extensão de Machine Learning na UFRJ com scripts em Python e análise de dados — código privado/interno).*
+
+### Contato
+* **E-mail:** ph10rabelo@gmail.com
+* **LinkedIn:** *(adicione seu link aqui)*
