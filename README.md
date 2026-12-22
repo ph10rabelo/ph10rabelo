@@ -12,6 +12,7 @@ Foco em **Dados, Inteligência Artificial & Desenvolvimento**
 - **Idiomas:** Inglês avançado | Espanhol intermediário
 
 ### O que você vai encontrar aqui
+- **[`chess-analytics-d3`](https://github.com/ph10rabelo/chess-analytics-d3):** Visualização interativa em D3.js ([ver no Observable](https://observablehq.com/@ph-lab/capturas-por-casa-no-xadrez)) analisando capturas por casa, densidade de capturas e distribuição de aberturas em 1.000 partidas.
 - **[`chess-java`](https://github.com/ph10rabelo/chess-java):** Implementação de um jogo de xadrez em Java com foco em orientação a objetos e modularização.
 - **[`cc-uerj-projetos`](https://github.com/ph10rabelo/cc-uerj-projetos):** Projetos acadêmicos da graduação na UERJ, reunindo algoritmos de Otimização em Grafos (Python) e exercícios de diferentes paradigmas de programação em Estruturas de Linguagens (Haskell e Prolog).
 
